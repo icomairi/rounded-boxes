@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rounded Boxes"
+  short_description: "Pill-like boxes and subtle button glow"
+  default_prompt: "Use $rounded-boxes to make frontend cards pill-like and add subtle button glow."
